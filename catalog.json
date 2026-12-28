@@ -37,10 +37,10 @@
                       "id":  "junkyard-brawl",
                       "title":  "Junkyard Brawl",
                       "tagline":  "Collect scrap, build bots and forge weapons. 2 to 4 players.",
-                      "version":  "0.2.0",
-                      "url":  "https://github.com/Jasper12343/jasper-arcade/releases/download/junkyard-brawl-0.2.0-d48e0ac8/JunkyardBrawl-v0.2.0-Windows.zip",
-                      "sha256":  "d48e0ac8507b83dc2933b930cdd3f6f1d76dacd37f33afe90494cae437c61a09",
-                      "size":  27218731,
+                      "version":  "0.2.1",
+                      "url":  "https://github.com/Jasper12343/jasper-arcade/releases/download/junkyard-brawl-0.2.1-97a1588c/JunkyardBrawl-v0.2.1-Windows.zip",
+                      "sha256":  "97a1588c85d40e1ba0f666d72528efc9fad33b39bc3dfa3e4922d91a87e96f70",
+                      "size":  27218575,
                       "exe":  "JunkyardBrawl/JunkyardBrawl.exe",
                       "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/junkyard-brawl-2.jpg"
                   }
