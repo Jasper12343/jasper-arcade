@@ -43,6 +43,17 @@
                       "size":  27254505,
                       "exe":  "JunkyardBrawl/JunkyardBrawl.exe",
                       "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/junkyard-brawl-4.jpg"
+                  },
+                  {
+                      "id":  "tag-remastered",
+                      "title":  "TAG Remastered",
+                      "tagline":  "Don\u0027t be it when time runs out. 2 players, one PC or same network.",
+                      "version":  "0.1.0",
+                      "url":  "https://github.com/Jasper12343/jasper-arcade/releases/download/tag-remastered-0.1.0-8e732393/TagRemastered-v0.1.0-Windows.zip",
+                      "sha256":  "8e73239307802c899dcd57425005245fdf2aca879812b43b0ac9ef5812a12904",
+                      "size":  35981435,
+                      "exe":  "TagRemastered/TagRemastered.exe",
+                      "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/tag-remastered-1.jpg"
                   }
               ]
 }
