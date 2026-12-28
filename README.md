@@ -4,7 +4,7 @@ One launcher with all my games.
 
 **[Get Jasper Arcade for Windows](https://github.com/Jasper12343/jasper-arcade/releases/latest/download/JasperArcade.exe)**
 
-Open `JasperArcade.exe`. It installs the games by itself (about 440 MB the first time) and keeps them up to date. Once installed, they start without internet.
+Open `JasperArcade.exe`. It installs the games by itself (about 465 MB the first time) and keeps them up to date. Once installed, they start without internet.
 
 Windows may say the publisher is unknown, because the program is not signed. Choose **More info**, then **Run anyway**.
 
@@ -12,6 +12,7 @@ Windows may say the publisher is unknown, because the program is not signed. Cho
 - **Empty the Fountain:** grab a million coins from a giant wishing fountain.
 - **3D Flappy Bird:** fly through the pipes alone, or race a friend online.
 - **One Million Bubbles:** pop every one of 1,000,000 bubbles.
+- **Junkyard Brawl:** collect scrap, build bots and forge weapons against up to 3 others.
 
 ## For Jasper
 - **New version of a game:** release it in its own repo as usual, then double-click `Publish.cmd`.

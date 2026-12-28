@@ -1,5 +1,6 @@
 { "games": [
   { "id": "empty-the-fountain", "repo": "Jasper12343/empty-the-fountain", "title": "Empty the Fountain", "tagline": "Grab a million coins from a giant wishing fountain.", "exe": "EmptyTheFountain/EmptyTheFountain.exe", "cover": "empty-the-fountain-1.jpg" },
   { "id": "flappy-bird-3d", "repo": "Jasper12343/3d-flappy-bird-game", "title": "3D Flappy Bird", "tagline": "Fly through the pipes alone, or race a friend online.", "exe": "3D Flappy Bird/3D Flappy Bird.exe", "cover": "3d-flappy-bird-1.jpg" },
-  { "id": "one-million-bubbles", "repo": "Jasper12343/one-million-bubbles", "title": "One Million Bubbles", "tagline": "Pop every one of 1,000,000 bubbles.", "exe": "MillionBubbles.exe", "cover": "one-million-bubbles-1.jpg" }
+  { "id": "one-million-bubbles", "repo": "Jasper12343/one-million-bubbles", "title": "One Million Bubbles", "tagline": "Pop every one of 1,000,000 bubbles.", "exe": "MillionBubbles.exe", "cover": "one-million-bubbles-1.jpg" },
+  { "id": "junkyard-brawl", "repo": "Jasper12343/junkyard-brawl", "title": "Junkyard Brawl", "tagline": "Collect scrap, build bots and forge weapons. 2 to 4 players.", "exe": "JunkyardBrawl/JunkyardBrawl.exe", "cover": "junkyard-brawl-1.jpg" }
 ] }
