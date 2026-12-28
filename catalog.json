@@ -1,6 +1,5 @@
 {
     "games":  [
-                  "https://github.com/Jasper12343/jasper-arcade/releases/tag/empty-the-fountain-0.21.0-e68b38a0",
                   {
                       "id":  "empty-the-fountain",
                       "title":  "Empty the Fountain",
@@ -12,7 +11,6 @@
                       "exe":  "EmptyTheFountain/EmptyTheFountain.exe",
                       "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/empty-the-fountain-1.jpg"
                   },
-                  "https://github.com/Jasper12343/jasper-arcade/releases/tag/flappy-bird-3d-1.6-6d5badc7",
                   {
                       "id":  "flappy-bird-3d",
                       "title":  "3D Flappy Bird",
@@ -24,7 +22,6 @@
                       "exe":  "3D Flappy Bird/3D Flappy Bird.exe",
                       "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/3d-flappy-bird-1.jpg"
                   },
-                  "https://github.com/Jasper12343/jasper-arcade/releases/tag/one-million-bubbles-0.7.0-4666f8fd",
                   {
                       "id":  "one-million-bubbles",
                       "title":  "One Million Bubbles",
