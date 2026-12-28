@@ -19,16 +19,17 @@ $list = foreach ($g in (Get-Content games.json -Raw -Encoding UTF8 | ConvertFrom
     if ($old[$g.id].sha256 -ne $sha) {
         Write-Host "$($g.title) $version is new, publishing it"
         $dir = "build\release\$tag"; New-Item -ItemType Directory -Force $dir | Out-Null
-        Run gh release download $rel.tag_name -R $g.repo -p $zip.name -D $dir --clobber
+        Run gh release download $rel.tag_name -R $g.repo -p $zip.name -D $dir --clobber | Out-Host
         if ((Get-FileHash "$dir\$($zip.name)").Hash.ToLower() -ne $sha) { throw "$($g.title): damaged download" }
         $there = @(Run gh release list -R $public --limit 200 --json tagName --jq '.[].tagName') -contains $tag
-        if ($there) { Run gh release upload $tag "$dir\$($zip.name)" -R $public --clobber }
-        else { Run gh release create $tag "$dir\$($zip.name)" -R $public --latest=false --title "$($g.title) $version" --notes "Game files for Jasper Arcade." }
+        if ($there) { Run gh release upload $tag "$dir\$($zip.name)" -R $public --clobber | Out-Host }
+        else { Run gh release create $tag "$dir\$($zip.name)" -R $public --latest=false --title "$($g.title) $version" --notes "Game files for Jasper Arcade." | Out-Host }
     } else { Write-Host "$($g.title) $version is already published" }
     [ordered]@{ id = $g.id; title = $g.title; tagline = $g.tagline; version = $version
         url = "https://github.com/$public/releases/download/$tag/$($zip.name)"; sha256 = $sha; size = $zip.size
         exe = $g.exe; cover = "https://github.com/$public/raw/main/covers/$($g.cover)" }
 }
+if (@($list | Where-Object { -not $_.sha256 }).Count) { throw "The game list is damaged, not publishing it" }
 # The list goes last, so a launcher never sees a game that is not uploaded yet.
 [IO.File]::WriteAllText("$PWD\catalog.json", ([ordered]@{ games = @($list) } | ConvertTo-Json -Depth 4))
 Run git add catalog.json games.json covers
