@@ -7,7 +7,7 @@ $public = 'Jasper12343/jasper-arcade'
 function Run { $exe, $rest = $args; & $exe @rest; if ($LASTEXITCODE) { throw "$exe failed: $rest" } }
 
 $old = @{}
-if (Test-Path catalog.json) { (Get-Content catalog.json -Raw -Encoding UTF8 | ConvertFrom-Json).games | ForEach-Object { $old[$_.id] = $_ } }
+if (Test-Path catalog.json) { (Get-Content catalog.json -Raw -Encoding UTF8 | ConvertFrom-Json).games | Where-Object { $_.id } | ForEach-Object { $old[$_.id] = $_ } }
 $list = foreach ($g in (Get-Content games.json -Raw -Encoding UTF8 | ConvertFrom-Json).games) {
     $rel = Run gh api "repos/$($g.repo)/releases/latest" | Out-String | ConvertFrom-Json
     $zip = @($rel.assets | Where-Object { $_.name -like '*Windows*.zip' })
