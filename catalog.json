@@ -1,0 +1,40 @@
+{
+    "games":  [
+                  "https://github.com/Jasper12343/jasper-arcade/releases/tag/empty-the-fountain-0.21.0-e68b38a0",
+                  {
+                      "id":  "empty-the-fountain",
+                      "title":  "Empty the Fountain",
+                      "tagline":  "Grab a million coins from a giant wishing fountain.",
+                      "version":  "0.21.0",
+                      "url":  "https://github.com/Jasper12343/jasper-arcade/releases/download/empty-the-fountain-0.21.0-e68b38a0/EmptyTheFountain-v0.21.0-Windows.zip",
+                      "sha256":  "e68b38a0260f033e13bd0223e8c5f021fbbf937a62a873bdccbc16093c54e2ae",
+                      "size":  32674954,
+                      "exe":  "EmptyTheFountain/EmptyTheFountain.exe",
+                      "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/empty-the-fountain-1.jpg"
+                  },
+                  "https://github.com/Jasper12343/jasper-arcade/releases/tag/flappy-bird-3d-1.6-6d5badc7",
+                  {
+                      "id":  "flappy-bird-3d",
+                      "title":  "3D Flappy Bird",
+                      "tagline":  "Fly through the pipes alone, or race a friend online.",
+                      "version":  "1.6",
+                      "url":  "https://github.com/Jasper12343/jasper-arcade/releases/download/flappy-bird-3d-1.6-6d5badc7/3D-Flappy-Bird-Windows.zip",
+                      "sha256":  "6d5badc739db31719f7a70f0bf09db7258749e2cdd668467e6c50f424e378f46",
+                      "size":  28854319,
+                      "exe":  "3D Flappy Bird/3D Flappy Bird.exe",
+                      "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/3d-flappy-bird-1.jpg"
+                  },
+                  "https://github.com/Jasper12343/jasper-arcade/releases/tag/one-million-bubbles-0.7.0-4666f8fd",
+                  {
+                      "id":  "one-million-bubbles",
+                      "title":  "One Million Bubbles",
+                      "tagline":  "Pop every one of 1,000,000 bubbles.",
+                      "version":  "0.7.0",
+                      "url":  "https://github.com/Jasper12343/jasper-arcade/releases/download/one-million-bubbles-0.7.0-4666f8fd/OneMillionBubbles-v0.7.0-Windows.zip",
+                      "sha256":  "4666f8fde3f4146ac7ee74dc6095e3f3f1783825e4ce6e7fee161a8e7b56328d",
+                      "size":  374895753,
+                      "exe":  "MillionBubbles.exe",
+                      "cover":  "https://github.com/Jasper12343/jasper-arcade/raw/main/covers/one-million-bubbles-1.jpg"
+                  }
+              ]
+}
